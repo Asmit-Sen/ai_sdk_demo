@@ -1,0 +1,1 @@
+{"success":false,"error":{"message":"Insufficient balance. This request costs ~0.6000 pollen, but your available paid balance is 0.0000. Top up at https://enter.pollinations.ai/pollen.","code":"INSUFFICIENT_BALANCE","timestamp":"2026-09-07T11:22:21.647Z"},"status":402}
